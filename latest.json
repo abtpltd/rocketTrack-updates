@@ -1,0 +1,20 @@
+{
+    "version":  "1.0.1",
+    "code":  10001,
+    "min":  "1.0.1",
+    "notes":  "First release this msg will be appears in mobile",
+    "apks":  {
+                 "arm64-v8a":  {
+                                   "url":  "https://github.com/abtpltd/rocketTrack-updates/raw/HEAD/releases/1.0.1/rockettrack-arm64-v8a.apk",
+                                   "sha256":  "1f2920d5ebfca69f811a170533bb49b1ac1ba57699028b283f03b58d2beacfe8"
+                               },
+                 "armeabi-v7a":  {
+                                     "url":  "https://github.com/abtpltd/rocketTrack-updates/raw/HEAD/releases/1.0.1/rockettrack-armeabi-v7a.apk",
+                                     "sha256":  "b99d584132fbe7eee3def6c055259e9eb7f57cc8ceeb825f5e36d7cf317820da"
+                                 },
+                 "x86_64":  {
+                                "url":  "https://github.com/abtpltd/rocketTrack-updates/raw/HEAD/releases/1.0.1/rockettrack-x86_64.apk",
+                                "sha256":  "5019e28800b6b7ea44ca1287d79fd186c292424d432111c054f7858d96a8bf2c"
+                            }
+             }
+}
