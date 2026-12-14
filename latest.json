@@ -1,20 +1,25 @@
 {
-    "version":  "1.0.1",
-    "code":  10001,
-    "min":  "1.0.1",
-    "notes":  "First release this msg will be appears in mobile",
+    "version":  "1.0.2",
+    "code":  10002,
+    "notes":  "App has auto update feature",
+    "min_version":  "",
+    "published_at":  "2026-12-14T11:59:56Z",
+    "commit":  "f77b5eaa6393ba4cd467a2614aae45d89091f844",
     "apks":  {
                  "arm64-v8a":  {
-                                   "url":  "https://github.com/abtpltd/rocketTrack-updates/raw/HEAD/releases/1.0.1/rockettrack-arm64-v8a.apk",
-                                   "sha256":  "1f2920d5ebfca69f811a170533bb49b1ac1ba57699028b283f03b58d2beacfe8"
+                                   "url":  "https://github.com/abtpltd/rocketTrack-updates/releases/download/v1.0.2/RocketTrack-1.0.2-arm64-v8a.apk",
+                                   "sha256":  "20e5898302f43e996bdce0528e58a3e7b7985b396400b4b9d1c0c9bd4bd3e30a",
+                                   "size":  28297818
                                },
                  "armeabi-v7a":  {
-                                     "url":  "https://github.com/abtpltd/rocketTrack-updates/raw/HEAD/releases/1.0.1/rockettrack-armeabi-v7a.apk",
-                                     "sha256":  "b99d584132fbe7eee3def6c055259e9eb7f57cc8ceeb825f5e36d7cf317820da"
+                                     "url":  "https://github.com/abtpltd/rocketTrack-updates/releases/download/v1.0.2/RocketTrack-1.0.2-armeabi-v7a.apk",
+                                     "sha256":  "42b6970f098ff27b0cd53876353b54d96837289886ef66b3a51a70fed3f19425",
+                                     "size":  24134860
                                  },
                  "x86_64":  {
-                                "url":  "https://github.com/abtpltd/rocketTrack-updates/raw/HEAD/releases/1.0.1/rockettrack-x86_64.apk",
-                                "sha256":  "5019e28800b6b7ea44ca1287d79fd186c292424d432111c054f7858d96a8bf2c"
+                                "url":  "https://github.com/abtpltd/rocketTrack-updates/releases/download/v1.0.2/RocketTrack-1.0.2-x86_64.apk",
+                                "sha256":  "f87ea0fa089e3318d0ea87376aa6f03ec9a14300f991437a7e45545dd948fd68",
+                                "size":  30771797
                             }
              }
 }
